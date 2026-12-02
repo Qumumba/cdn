@@ -1,6 +1,9 @@
 # Chrome
 storage.googleapis.com
 
+# Compare the Market
+comparethemarket.com
+
 # DDNS
 freemyip.com
 ifconfig.me
